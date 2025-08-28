@@ -14,6 +14,8 @@
    git tag 0.1.0
    ```
 4. Push tag
+   ```bash
    git push origin 0.1.0
+   ```
 5. Wait for the [github action](https://github.com/adewg/ICAR-pydantic/actions) to complete
 6. Go see the new release on pypi https://pypi.org/project/ICAR-pydantic/
